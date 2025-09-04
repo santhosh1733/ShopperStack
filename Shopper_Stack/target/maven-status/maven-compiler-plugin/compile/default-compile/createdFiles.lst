@@ -1,0 +1,10 @@
+com\shopperstack\ecommerce\IEndpoint\ShopperIEndPoints.class
+com\shopperstack\ecommerce\pojoUtility\Addresspojo.class
+com\shopperstack\ecommerce\GenericUtility\FileUtility.class
+com\shopperstack\ecommerce\pojoUtility\Registershopper.class
+com\shopperstack\ecommerce\ApibaseTest\APIBaseTest.class
+com\shopperstack\ecommerce\pojoUtility\orderpojo.class
+com\shopperstack\ecommerce\GenericUtility\DatabaseUtility.class
+com\shopperstack\ecommerce\GenericUtility\ExcelUtility.class
+com\shopperstack\ecommerce\GenericUtility\RestAssuredUtility.class
+com\shopperstack\ecommerce\GenericUtility\JavaUtility.class

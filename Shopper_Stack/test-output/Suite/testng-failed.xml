@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="ShopperProfileTest.CartTest">
+        <methods>
+          <include name="getCartTest"/>
+          <include name="databaseconnection"/>
+          <include name="disConnectDatabase"/>
+          <include name="updateCartTest"/>
+          <include name="createCartTest"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.CartTest -->
+      <class name="ShopperProfileTest.ReviewTest">
+        <methods>
+          <include name="updateReviwTest"/>
+          <include name="databaseconnection"/>
+          <include name="disConnectDatabase"/>
+          <include name="getREviewTest"/>
+          <include name="createReviewTest"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.ReviewTest -->
+      <class name="ShopperProfileTest.ViewAllTheProductTest">
+        <methods>
+          <include name="viewProductTest"/>
+          <include name="databaseconnection"/>
+          <include name="disConnectDatabase"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.ViewAllTheProductTest -->
+      <class name="ShopperProfileTest.WishListTest">
+        <methods>
+          <include name="databaseconnection"/>
+          <include name="deleteWishListTest"/>
+          <include name="disConnectDatabase"/>
+          <include name="addWishListTest"/>
+          <include name="getWishListTest"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.WishListTest -->
+      <class name="ShopperProfileTest.OrderTest">
+        <methods>
+          <include name="createOrderTest"/>
+          <include name="databaseconnection"/>
+          <include name="updateOrderStatusTest"/>
+          <include name="disConnectDatabase"/>
+          <include name="getOrderTest"/>
+          <include name="getInvoiceTest"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.OrderTest -->
+      <class name="ShopperProfileTest.AddressTest">
+        <methods>
+          <include name="addAddressTest"/>
+          <include name="getAddressTest"/>
+          <include name="databaseconnection"/>
+          <include name="disConnectDatabase"/>
+          <include name="updateAddressTest"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.AddressTest -->
+      <class name="ShopperProfileTest.LoginTest">
+        <methods>
+          <include name="databaseconnection"/>
+          <include name="disConnectDatabase"/>
+          <include name="loginTest"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.LoginTest -->
+      <class name="ShopperProfileTest.DeleteTest">
+        <methods>
+          <include name="deleteAddressTest"/>
+          <include name="deleteReviewTest"/>
+          <include name="databaseconnection"/>
+          <include name="disConnectDatabase"/>
+        </methods>
+      </class> <!-- ShopperProfileTest.DeleteTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
